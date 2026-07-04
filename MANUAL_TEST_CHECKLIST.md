@@ -1,0 +1,24 @@
+# Flip Focus 1.0 — manual test checklist
+
+- [ ] Launch succeeds and Home, Focus, Stats, Account tabs all open.
+- [ ] Home presets 5/10/15/30/60 select correctly; Custom accepts 1–1440 minutes.
+- [ ] Start opens the immersive timer and the countdown decreases.
+- [ ] Timer controls are hidden initially; tap reveals Pause/Resume and Stop and save; overlay auto-hides while running.
+- [ ] Stop and save returns Home and records actual elapsed time (for example, 18 / 30 min).
+- [ ] A timer reaching zero is saved as finished and Done returns Home.
+- [ ] Focus transitions through focus/break cycles; pause/resume and stop-and-save work.
+- [ ] Focus statistics include focus seconds only and exclude break seconds.
+- [ ] Stats values for today/week/month/all time, best day, average, session count, and partial count match history.
+- [ ] Account opens Themes and Settings; account, payment, and VIP areas remain clearly unavailable in this beta.
+- [ ] Selected theme persists after a full app restart.
+- [ ] Sound, vibration, keep-awake, and language preference persist after restart.
+- [ ] Language switches between System default, English, and Русский without restarting.
+- [ ] Main navigation, timers, stats, account, themes, and settings appear in Russian when selected.
+- [ ] Settings → Privacy Policy opens locally in both English and Russian.
+- [ ] A running timer remains accurate after backgrounding and resuming the app.
+- [ ] Pause freezes real active time; time spent paused is excluded after Resume.
+- [ ] Keep-screen-awake ON prevents sleep during both fullscreen timers.
+- [ ] Keep-screen-awake OFF allows normal sleep; wakelock is disabled after leaving fullscreen.
+- [ ] Timer completion after background/resume creates exactly one session.
+- [ ] Completion sound and vibration follow their saved switches on supported devices.
+- [ ] Check 320 px phone, standard phone, tablet, BlueStacks, and 1000+ px desktop widths for overflow and centered content.

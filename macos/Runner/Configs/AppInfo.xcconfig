@@ -1,0 +1,12 @@
+// Application-level settings for the Runner target.
+//
+// This file defines the visible macOS app metadata for Flip Focus.
+
+// The application's name. By default this is also the title of the Flutter window.
+PRODUCT_NAME = Flip Focus
+
+// The application's bundle identifier
+PRODUCT_BUNDLE_IDENTIFIER = com.flipfocus.app
+
+// The copyright displayed in application information
+PRODUCT_COPYRIGHT = Copyright © 2026 com.flipfocus. All rights reserved.

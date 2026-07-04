@@ -1,0 +1,32 @@
+# Flip Focus Beta Release Checklist
+
+- [ ] App name is correct
+- [ ] Package ID is final
+- [ ] Version is configured
+- [ ] App icon exists
+- [ ] README complete
+- [ ] ROADMAP exists
+- [ ] BACKLOG exists
+- [ ] CHANGELOG exists
+- [ ] PRIVACY.md complete
+- [ ] License decision complete
+- [ ] Login and payment/VIP flows are real, not fake (server-verified; see `~/Projects/platform-server/README.md`)
+- [ ] Backend deployed with production secrets (not the `.env.example` dev defaults) and behind TLS
+- [ ] Google Play Console `vip_lifetime` product and service account configured before enabling billing in production
+- [ ] Security review of auth/billing implementation completed
+- [ ] Timer works
+- [ ] Focus/break cycles work
+- [ ] Partial sessions save correctly
+- [ ] Stats load correctly
+- [ ] Corrupted local storage does not crash app
+- [ ] Theme persists
+- [ ] Language persists
+- [ ] Sound setting tested manually
+- [ ] Arch Linux sound dependencies documented/tested:
+      `sudo pacman -S --needed gstreamer gst-plugins-base gst-plugins-good gst-plugins-bad gst-plugins-ugly gst-libav`
+- [ ] Vibration setting tested manually
+- [ ] Keep-screen-awake tested manually
+- [ ] Android APK builds
+- [ ] Linux build works
+- [ ] Manual phone test completed
+- [ ] Manual desktop test completed
